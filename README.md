@@ -27,7 +27,7 @@ Projeto final da disciplina **Data Project: Modeling & Implementation** (Faculda
 | Anos finais | Hist Gradient Boosting | 0,516 (0,472) | 0,590 | 2,9× |
 | Anos iniciais | Hist Gradient Boosting | 0,468 (0,412) | 0,533 | 3,5× |
 
-Validação cruzada agrupada por município (5 dobras). **Critério de aceite:** precisão no top 10% ≥ 2× a prevalência e PR-AUC acima da Regressão Logística; atendido nas três etapas. Valores exatos e relatórios em PDF em `resultados/` (um por fase).
+Validação cruzada agrupada por município (5 dobras). **Critério de aceite:** precisão no top 10% ≥ 2× a prevalência e PR-AUC acima da Regressão Logística; atendido nas três etapas. Valores exatos em `resultados/` (CSV e gráficos por fase); o relatório em PDF da avaliação está em `resultados/04_avaliacao/`.
 
 ## Estrutura do repositório
 
@@ -61,7 +61,8 @@ Portal: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos
 
 ## Limitações
 
-- Modelo associativo (ver aviso acima); o ano de referência das taxas está a confirmar na nota técnica do Inep.
+- Modelo associativo (ver aviso acima): taxas e preditoras são do mesmo ano (2025).
+- A UF é preditora; o desempenho dentro de cada UF não foi medido.
 - Nos anos iniciais, o rótulo "taxa > 0" é sensível ao porte da escola (escolas pequenas têm mais chance de taxa zero).
 - XGBoost, previsto no planejamento, foi substituído por Hist Gradient Boosting (scikit-learn); hiperparâmetros fixos, sem busca.
 - Equipe de apoio, conectividade e EJA não estão na base; essas hipóteses não foram testadas.
