@@ -1,0 +1,13 @@
+etapa,modelo,config,params,pr_auc_treino,pr_auc_teste,prec_top10_teste,prevalencia_teste,melhor_busca_cv
+ensino_medio,HGB,padrao,"{""max_iter"": 250, ""max_depth"": 6, ""learning_rate"": 0.05, ""min_samples_leaf"": 20}",0.7057,0.5075,0.5915,0.1753,
+ensino_medio,HGB,ajustado,"{""max_iter"": 400, ""max_depth"": 3, ""learning_rate"": 0.1, ""min_samples_leaf"": 50, ""l2_regularization"": 10}",0.6358,0.5042,0.5809,0.1753,0.5827
+ensino_medio,RF,padrao,"{""n_estimators"": 250, ""max_depth"": 14, ""min_samples_leaf"": 8}",0.7735,0.5267,0.6101,0.1753,
+ensino_medio,RF,ajustado,"{""n_estimators"": 150, ""max_depth"": 14, ""min_samples_leaf"": 8, ""max_features"": 0.5}",0.8582,0.514,0.6021,0.1753,0.5705
+anos_finais,HGB,padrao,"{""max_iter"": 250, ""max_depth"": 6, ""learning_rate"": 0.05, ""min_samples_leaf"": 20}",0.6569,0.5751,0.6677,0.2106,
+anos_finais,HGB,ajustado,"{""max_iter"": 250, ""max_depth"": 6, ""learning_rate"": 0.1, ""min_samples_leaf"": 50, ""l2_regularization"": 10}",0.6363,0.5742,0.6636,0.2106,0.5668
+anos_finais,RF,padrao,"{""n_estimators"": 250, ""max_depth"": 14, ""min_samples_leaf"": 8}",0.746,0.5633,0.6555,0.2106,
+anos_finais,RF,ajustado,"{""n_estimators"": 250, ""max_depth"": 8, ""min_samples_leaf"": 20, ""max_features"": 0.5}",0.6397,0.572,0.6656,0.2106,0.5651
+anos_iniciais,HGB,padrao,"{""max_iter"": 250, ""max_depth"": 6, ""learning_rate"": 0.05, ""min_samples_leaf"": 20}",0.5903,0.5654,0.6363,0.1599,
+anos_iniciais,HGB,ajustado,"{""max_iter"": 400, ""max_depth"": 6, ""learning_rate"": 0.1, ""min_samples_leaf"": 200, ""l2_regularization"": 10}",0.5836,0.5671,0.6303,0.1599,0.5085
+anos_iniciais,RF,padrao,"{""n_estimators"": 250, ""max_depth"": 14, ""min_samples_leaf"": 8}",0.6917,0.5624,0.6355,0.1599,
+anos_iniciais,RF,ajustado,"{""n_estimators"": 250, ""max_depth"": 10, ""min_samples_leaf"": 8, ""max_features"": 0.3}",0.6391,0.5629,0.6363,0.1599,0.5003
